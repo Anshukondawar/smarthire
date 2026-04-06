@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-SmarthireApplication<smarthire>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.development.smarthire.SmarthireApplication",
+            "projectName": "smarthire",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
